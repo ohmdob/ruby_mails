@@ -1,0 +1,30 @@
+# Environment
+.env
+.env.local
+.env.production
+
+# Node
+node_modules/
+.next/
+out/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Mail data
+maildata/
+mailstate/
+maillogs/
+config/opendkim/
+certs/
+backups/
